@@ -1,0 +1,45 @@
+# Environment & Secrets
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Property images (large binary assets)
+property_images/
+
+# Model weights & embeddings cache
+*.bin
+*.pt
+sentence_transformers_cache/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Alembic auto-generated
+migrations/versions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+nul

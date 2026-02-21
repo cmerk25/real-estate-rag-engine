@@ -1,0 +1,253 @@
+{
+  "id": 217430,
+  "parent_id": 217430,
+  "slug": "apartamento-en-venta-de-3-habitaciones-en-gazcue-217430",
+  "name": "TORRE ARKHO II",
+  "property_title": null,
+  "is_favorite": null,
+  "address": "C. Arboleda 11, Santo Domingo",
+  "description": "<p><p data-start=\"99\" data-end=\"482\" style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><strong data-start=\"99\" data-end=\"482\">Apartamento amplio y bien distribuido de 152.31 m² ubicado en el exclusivo sector de Gazcue, en un 5to nivel que garantiza privacidad y buena ventilación. Cuenta con 3 confortables habitaciones, 2 baños y medio, elegante sala y comedor integrada, balcón ideal para el descanso y 2 parqueos. Una excelente opción para vivir con comodidad en una zona céntrica y de alta valorización.</strong></p><p data-start=\"484\" data-end=\"579\" data-is-last-node=\"\" data-is-only-node=\"\" style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><br></p></p>",
+  "price": "325000.00",
+  "alternate_price": null,
+  "total_comission": null,
+  "currency": {
+    "iso": "USD",
+    "symbol": "US"
+  },
+  "alternative_currency": {
+    "iso": null,
+    "symbol": null
+  },
+  "agent_list": [
+    {
+      "id": 129,
+      "picture": "https://images.remaxrd.com/media/pictures/people/profile_picture_1736895925.png",
+      "name": "Wally Perez",
+      "email": "Wallyperez@remaxcity.net",
+      "mobile": "8094576356",
+      "phone": "8097387000",
+      "phone2": "8095973012",
+      "agency_id": 95,
+      "agency_name": "REMAX City",
+      "is_active": 1,
+      "pivot": {
+        "realstate_id": 217430,
+        "people_id": 129,
+        "is_no_broker": 0,
+        "order": 1
+      }
+    }
+  ],
+  "business_type": "Venta",
+  "arrangement": "Exclusivo",
+  "realstatetype_id": null,
+  "realstate_type": "Apartamento",
+  "sqm_construction": "152.31",
+  "sqm_land": "152.31",
+  "parking_spots": 2,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "half_bathrooms": 1,
+  "dressers": null,
+  "city": "SANTO DOMINGO DE GUZMÁN",
+  "city_id": 1,
+  "sector": "URBANIZACIÓN REAL",
+  "sector_id": 63,
+  "latitude": 18.4442,
+  "longitude": -69.97,
+  "maintenance_fee": null,
+  "is_collection": null,
+  "status": "Disponible",
+  "status_id": 0,
+  "visit_status": 1,
+  "floor_level": 5,
+  "floors_total": null,
+  "pumps": null,
+  "condition_status": "Reventa",
+  "realstate_tour_url": null,
+  "trust_name": null,
+  "trust_entity_id": null,
+  "trust_entity_name": null,
+  "trust_entity_slug": null,
+  "trust_entity_created": null,
+  "full_improvements": [
+    {
+      "realstate_id": 217430,
+      "name": "Mejoras",
+      "value": "Ascensor"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Techo",
+      "value": "Yeso"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Pisos",
+      "value": "Porcelanato"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Mejoras",
+      "value": "Planta Eléctrica (Común)"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Uso",
+      "value": "Residencial"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Ubicaci&oacute;n",
+      "value": "Medial"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Marcos",
+      "value": "Roble"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Gabinetes",
+      "value": "Roble"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Puertas",
+      "value": "Roble"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Closets",
+      "value": "Roble"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Ventanas",
+      "value": "Cristal"
+    },
+    {
+      "realstate_id": 217430,
+      "name": "Mejoras",
+      "value": "Portón Eléctrico"
+    }
+  ],
+  "pictures": [
+    {
+      "id": 1921753,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795405-7399d59b-6b54-4a6e-b3fa-28503de62f93.png",
+      "order": 1,
+      "comment": null
+    },
+    {
+      "id": 1921754,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795416-ad125e7f-105b-40d2-9abe-a43f5fb55308.png",
+      "order": 2,
+      "comment": null
+    },
+    {
+      "id": 1921755,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795421-533b4786-99d7-47fd-a24c-fbb2bbacfa03.png",
+      "order": 3,
+      "comment": null
+    },
+    {
+      "id": 1921756,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795430-d547626d-8822-42ec-8721-5f7b7cbc9593.png",
+      "order": 4,
+      "comment": null
+    },
+    {
+      "id": 1921757,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795438-cfca906d-246f-4885-94a6-b028f9966ce2.png",
+      "order": 5,
+      "comment": null
+    },
+    {
+      "id": 1921758,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795449-de696a42-9eb4-426d-a99d-7eddfce3be8c.png",
+      "order": 6,
+      "comment": null
+    },
+    {
+      "id": 1921759,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795459-a35cfcfa-0371-4d09-8a35-42e292ea7e5f.png",
+      "order": 7,
+      "comment": null
+    },
+    {
+      "id": 1921760,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795459-43f711ed-4a67-479c-983f-f223b9978494.png",
+      "order": 8,
+      "comment": null
+    },
+    {
+      "id": 1921761,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795467-01d2d7b7-187b-4af0-9819-a8a0d7736416.png",
+      "order": 9,
+      "comment": null
+    },
+    {
+      "id": 1921762,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795479-bc9c3e8f-77d4-4938-8dc4-6c73af21d392.png",
+      "order": 10,
+      "comment": null
+    },
+    {
+      "id": 1921763,
+      "realstate_id": 217430,
+      "pictures": "https://images.remaxrd.com/media/pictures/watermark/big/D-3496-1769795483-196e3e20-9d5d-4576-8823-cbcdd0414fa4.png",
+      "order": 11,
+      "comment": null
+    }
+  ],
+  "videos": [],
+  "views_counter": null,
+  "likes_counter": null,
+  "project": null,
+  "agency": null,
+  "info": [
+    {
+      "id": 22135,
+      "realstate_id": 217430,
+      "language_id": 1,
+      "title": "Apartamento en Venta de 3 Habitaciones en Gazcue",
+      "description": "<p><p data-start=\"99\" data-end=\"482\" style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><strong data-start=\"99\" data-end=\"482\">Apartamento amplio y bien distribuido de 152.31 m² ubicado en el exclusivo sector de Gazcue, en un 5to nivel que garantiza privacidad y buena ventilación. Cuenta con 3 confortables habitaciones, 2 baños y medio, elegante sala y comedor integrada, balcón ideal para el descanso y 2 parqueos. Una excelente opción para vivir con comodidad en una zona céntrica y de alta valorización.</strong></p><p data-start=\"484\" data-end=\"579\" data-is-last-node=\"\" data-is-only-node=\"\" style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\"><br></p></p>",
+      "sanitized_description": "Apartamento amplio y bien distribuido de 152.31 m² ubicado en el exclusivo sector de Gazcue, en un 5to nivel que garantiza privacidad y buena ventilación. Cuenta con 3 confortables habitaciones, 2 baños y medio, elegante sala y comedor integrada, balcón ideal para el descanso y 2 parqueos. Una excelente opción para vivir con comodidad en una zona céntrica y de alta valorización.",
+      "keywords": "",
+      "short_description": ""
+    }
+  ],
+  "has_important_alert": null,
+  "important_alert_message": null,
+  "agents": [
+    {
+      "id": 129,
+      "picture": "https://images.remaxrd.com/media/pictures/people/profile_picture_1736895925.png",
+      "name": "Wally Perez",
+      "email": "Wallyperez@remaxcity.net",
+      "mobile": "8094576356",
+      "phone": "8097387000",
+      "phone2": "8095973012",
+      "agency_id": 95,
+      "agency_name": "REMAX City",
+      "is_active": 1,
+      "pivot": {
+        "realstate_id": 217430,
+        "people_id": 129,
+        "is_no_broker": 0,
+        "order": 1
+      }
+    }
+  ]
+}
