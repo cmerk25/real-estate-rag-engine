@@ -43,3 +43,30 @@ Thumbs.db
 # Streamlit
 .streamlit/secrets.toml
 nul
+
+# Logs
+*.log
+
+# Debug artifacts
+*.html
+remax_debug.json
+complete_refresh_output.txt
+properties_to_rescrape.txt
+reference_tools.txt
+
+# Agent/tool directories
+.agent/
+progress/
+
+# Internal dev notes (not for public)
+TODO_TOMORROW.md
+HONEST_STATUS.md
+SYSTEM_STATUS.md
+suggestion.md
+IMPLEMENTATION_SUMMARY.md
+INSTALL_SUMMARY.md
+
+# Windows-specific dev scripts
+*.ps1
+*.bat
+scheduled_pipeline.bat
